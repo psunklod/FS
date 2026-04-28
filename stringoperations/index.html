@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Operations</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>String Operations</h1>
+        
+        <div class="input-section">
+            <label for="stringInput">Enter a string:</label>
+            <textarea id="stringInput" placeholder="Type something here..."></textarea>
+        </div>
+
+        <div class="operations">
+            <button onclick="reverseString()">Reverse</button>
+            <button onclick="toUpperCase()">Uppercase</button>
+            <button onclick="toLowerCase()">Lowercase</button>
+            <button onclick="getLength()">Length</button>
+            <button class="clear-btn" onclick="clearAll()">Clear</button>
+        </div>
+
+        <div class="results">
+            <h2>Results:</h2>
+            <div class="result-item">
+                <label>Original Length:</label>
+                <p id="lengthResult">0</p>
+            </div>
+            <div class="result-item">
+                <label>Reversed:</label>
+                <textarea id="reversedResult" readonly></textarea>
+            </div>
+            <div class="result-item">
+                <label>Uppercase:</label>
+                <textarea id="uppercaseResult" readonly></textarea>
+            </div>
+            <div class="result-item">
+                <label>Lowercase:</label>
+                <textarea id="lowercaseResult" readonly></textarea>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

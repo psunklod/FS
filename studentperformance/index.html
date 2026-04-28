@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Performance Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Student Performance Dashboard</h1>
+            <p class="subtitle">Academic Analytics & Progress Tracking</p>
+        </div>
+
+        <div class="performance-summary">
+            <div class="summary-card">
+                <span class="label">Class Average</span>
+                <span class="value">78.5%</span>
+            </div>
+            <div class="summary-card">
+                <span class="label">Top Performer</span>
+                <span class="value">95%</span>
+            </div>
+            <div class="summary-card">
+                <span class="label">Avg Attendance</span>
+                <span class="value">88%</span>
+            </div>
+            <div class="summary-card">
+                <span class="label">Pass Rate</span>
+                <span class="value">92%</span>
+            </div>
+        </div>
+
+        <div class="charts-grid">
+            <div class="chart-section">
+                <h2>Student Marks Distribution (Bar Chart)</h2>
+                <div class="chart-wrapper">
+                    <canvas id="marksChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-section">
+                <h2>Subject Performance (Radar Chart)</h2>
+                <div class="chart-wrapper">
+                    <canvas id="subjectChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-section">
+                <h2>Progress Over Time (Line Chart)</h2>
+                <div class="chart-wrapper">
+                    <canvas id="progressChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-section">
+                <h2>Grade Distribution (Pie Chart)</h2>
+                <div class="chart-wrapper">
+                    <canvas id="gradeChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-section">
+                <h2>Attendance by Month (Bar Chart)</h2>
+                <div class="chart-wrapper">
+                    <canvas id="attendanceChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-section">
+                <h2>Performance Category (Doughnut Chart)</h2>
+                <div class="chart-wrapper">
+                    <canvas id="categoryChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <div class="student-list">
+            <h2>Top 5 Performers</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Student Name</th>
+                        <th>Average Marks</th>
+                        <th>Attendance</th>
+                        <th>Grade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="grade-a">
+                        <td>1</td>
+                        <td>Rajesh Kumar</td>
+                        <td>95</td>
+                        <td>98%</td>
+                        <td>A+</td>
+                    </tr>
+                    <tr class="grade-a">
+                        <td>2</td>
+                        <td>Priya Singh</td>
+                        <td>92</td>
+                        <td>96%</td>
+                        <td>A</td>
+                    </tr>
+                    <tr class="grade-a">
+                        <td>3</td>
+                        <td>Arjun Sharma</td>
+                        <td>89</td>
+                        <td>94%</td>
+                        <td>A</td>
+                    </tr>
+                    <tr class="grade-b">
+                        <td>4</td>
+                        <td>Neha Patel</td>
+                        <td>85</td>
+                        <td>92%</td>
+                        <td>B+</td>
+                    </tr>
+                    <tr class="grade-b">
+                        <td>5</td>
+                        <td>Vikram Desai</td>
+                        <td>82</td>
+                        <td>90%</td>
+                        <td>B</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

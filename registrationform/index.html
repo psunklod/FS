@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+
+    <!-- Link to styles.css -->
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Join Our Community</h1>
+            <p>Complete your registration in just a few minutes</p>
+        </div>
+
+        <div class="form-wrapper">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <form id="registrationForm">
+                <!-- Personal Information -->
+                <div class="form-section">
+                    <div class="form-section-title">
+                     Personal Information
+                    </div>
+                    
+                    <div class="form-row full">
+                        <div class="form-group">
+                            <label for="name">Full Name <span class="required">*</span></label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number <span class="required">*</span></label>
+                            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required>
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="dob">Date of Birth <span class="required">*</span></label>
+                            <input type="date" id="dob" name="dob" required>
+                            <span class="error-message" id="dobError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label>Gender <span class="required">*</span></label>
+                            <div class="radio-group">
+                                <label>
+                                    <input type="radio" name="gender" value="Male" required> Male
+                                </label>
+                                <label>
+                                    <input type="radio" name="gender" value="Female"> Female
+                                </label>
+                                <label>
+                                    <input type="radio" name="gender" value="Other"> Other
+                                </label>
+                            </div>
+                            <span class="error-message" id="genderError"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-divider"></div>
+
+                <!-- Academic Information -->
+                <div class="form-section">
+                    <div class="form-section-title">
+                        Academic Information
+                    </div>
+
+                    <div class="form-row full">
+                        <div class="form-group">
+                            <label for="course">Course <span class="required">*</span></label>
+                            <select id="course" name="course" required>
+                                <option value="">Select a course</option>
+                                <option value="Bachelor of Science">Bachelor of Science</option>
+                                <option value="Bachelor of Technology">Bachelor of Technology</option>
+                                <option value="Bachelor of Commerce">Bachelor of Commerce</option>
+                                <option value="Bachelor of Arts">Bachelor of Arts</option>
+                                <option value="Master of Science">Master of Science</option>
+                                <option value="Master of Business Administration">Master of Business Administration</option>
+                            </select>
+                            <span class="error-message" id="courseError"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-divider"></div>
+
+                <!-- Contact Information -->
+                <div class="form-section">
+                    <div class="form-section-title">
+                        Contact Information
+                    </div>
+
+                    <div class="form-row full">
+                        <div class="form-group">
+                            <label for="address">Complete Address <span class="required">*</span></label>
+                            <textarea id="address" name="address" placeholder="Enter your street address, city, state and postal code" required></textarea>
+                            <span class="error-message" id="addressError"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-divider"></div>
+
+                <!-- Agreements -->
+                <div class="form-section">
+                    <div class="form-group">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">I agree to the terms and conditions and privacy policy</label>
+                        </div>
+                        <span class="error-message" id="termsError"></span>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit" class="btn btn-submit">Register Now</button>
+                    <button type="reset" class="btn btn-reset">Clear Form</button>
+                </div>
+            </form>
+
+            <div id="successMessage" class="success-message">
+                <div class="success-icon">✓</div>
+                <h3>Registration Successful!</h3>
+                <p>Welcome! Your registration has been submitted. We'll contact you shortly with next steps.</p>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Link to script.js -->
+    <script src="script.js"></script>
+</body>
+</html>

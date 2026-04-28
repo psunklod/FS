@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Product Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Product Gallery</h1>
+        <p class="subtitle">Browse our amazing products</p>
+        
+        <div id="gallery" class="gallery"></div>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <img id="modalImage" src="" alt="">
+            <p id="modalDescription"></p>
+            <p class="modal-price">Price: $<span id="modalPrice"></span></p>
+            
+            <div class="modal-actions">
+                <input type="number" id="quantity" min="1" value="1" placeholder="Quantity">
+                <button id="confirmBtn" class="confirm-btn">Confirm Purchase</button>
+                <button id="cancelBtn" class="cancel-btn">Cancel</button>
+            </div>
+            
+            <div id="successMessage" class="success-message" style="display: none;">
+                <p>Purchase successful! Thank you for your order.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    color: #1976d2;
+    margin-bottom: 10px;
+    font-size: 2em;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 0.95em;
+}
+
+.weather-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.summary-card {
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.summary-card.temp {
+    background: #ffebee;
+    border-left: 4px solid #ff4444;
+}
+
+.summary-card.humidity {
+    background: #e3f2fd;
+    border-left: 4px solid #1976d2;
+}
+
+.summary-card.rainfall {
+    background: #e8f5e9;
+    border-left: 4px solid #4caf50;
+}
+
+.summary-card.wind {
+    background: #fff3e0;
+    border-left: 4px solid #ff9800;
+}
+
+.summary-card .label {
+    display: block;
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.summary-card .value {
+    display: block;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.summary-card.temp .value {
+    color: #ff4444;
+}
+
+.summary-card.humidity .value {
+    color: #1976d2;
+}
+
+.summary-card.rainfall .value {
+    color: #4caf50;
+}
+
+.summary-card.wind .value {
+    color: #ff9800;
+}
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.chart-section {
+    background: #fafafa;
+    padding: 20px;
+    border-radius: 5px;
+    border: 1px solid #eee;
+}
+
+.chart-section h2 {
+    color: #1976d2;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 1.1em;
+}
+
+.chart-wrapper {
+    position: relative;
+    height: 300px;
+}
+
+.data-table {
+    margin-top: 40px;
+}
+
+.data-table h2 {
+    color: #1976d2;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.3em;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fafafa;
+}
+
+table th,
+table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+    font-size: 0.9em;
+}
+
+table th {
+    background: #1976d2;
+    color: white;
+    font-weight: bold;
+}
+
+table tbody tr:hover {
+    background: #f0f0f0;
+}
+
+table td {
+    color: #555;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+
+    .header h1 {
+        font-size: 1.5em;
+    }
+
+    .weather-summary {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .summary-card {
+        padding: 15px;
+    }
+
+    .summary-card .label {
+        font-size: 0.8em;
+        margin-bottom: 5px;
+    }
+
+    .summary-card .value {
+        font-size: 1.4em;
+    }
+
+    .charts-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-bottom: 30px;
+    }
+
+    .chart-wrapper {
+        height: 250px;
+    }
+
+    table th,
+    table td {
+        padding: 8px;
+        font-size: 0.8em;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 1.2em;
+    }
+
+    .subtitle {
+        font-size: 0.85em;
+    }
+
+    .weather-summary {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-bottom: 25px;
+    }
+
+    .summary-card {
+        padding: 12px;
+    }
+
+    .summary-card .label {
+        font-size: 0.75em;
+    }
+
+    .summary-card .value {
+        font-size: 1.2em;
+    }
+
+    .chart-section {
+        padding: 15px;
+        margin-bottom: 10px;
+    }
+
+    .chart-section h2 {
+        font-size: 0.95em;
+        margin-bottom: 10px;
+    }
+
+    .chart-wrapper {
+        height: 200px;
+    }
+
+    .data-table h2 {
+        font-size: 1.1em;
+        margin-bottom: 15px;
+    }
+
+    table th,
+    table td {
+        padding: 6px;
+        font-size: 0.7em;
+    }
+}

@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f5f5f5;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border: 1px solid #ddd;
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-size: 1.8em;
+    text-align: center;
+}
+
+.skill-bar {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.skill-label {
+    min-width: 100px;
+    font-weight: bold;
+    font-size: 0.95em;
+}
+
+.skill-track {
+    flex: 1;
+    height: 20px;
+    background: #e0e0e0;
+    border: 1px solid #999;
+}
+
+.skill-fill {
+    height: 100%;
+    background: #4CAF50;
+    display: block;
+}
+
+.skill-percentage {
+    min-width: 45px;
+    text-align: right;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#skillName,
+#skillPercentage {
+    padding: 8px;
+    border: 1px solid #999;
+    font-size: 0.95em;
+}
+
+#skillName {
+    flex: 1;
+}
+
+#skillPercentage {
+    width: 120px;
+}
+
+#addBtn {
+    padding: 8px 15px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95em;
+}
+
+#addBtn:hover {
+    background: #45a049;
+}

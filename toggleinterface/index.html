@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Toggle Interface</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Pricing Plans</h1>
+        
+        <div class="input-section">
+            <input type="text" id="planName" placeholder="Plan name (e.g., Basic)">
+            <input type="number" id="monthlyPrice" placeholder="Monthly price" min="0">
+            <input type="number" id="yearlyPrice" placeholder="Auto-calculated (or enter yearly)" min="0">
+            <button id="addBtn">Add Plan</button>
+        </div>
+
+        <div class="toggle-section">
+            <span class="toggle-label monthly-label">Monthly</span>
+            <input type="checkbox" id="billingToggle">
+            <span class="toggle-label yearly-label">Yearly</span>
+        </div>
+
+        <div id="pricing-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

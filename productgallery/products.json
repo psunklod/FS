@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 79.99,
+    "image": "https://via.placeholder.com/200?text=Headphones",
+    "description": "High-quality wireless headphones with active noise cancellation"
+  },
+  {
+    "id": 2,
+    "name": "Smartphone",
+    "price": 599.99,
+    "image": "https://via.placeholder.com/200?text=Smartphone",
+    "description": "Latest model smartphone with advanced features"
+  },
+  {
+    "id": 3,
+    "name": "Laptop",
+    "price": 1299.99,
+    "image": "https://via.placeholder.com/200?text=Laptop",
+    "description": "Powerful laptop for work and gaming"
+  },
+  {
+    "id": 4,
+    "name": "Smartwatch",
+    "price": 249.99,
+    "image": "https://via.placeholder.com/200?text=Smartwatch",
+    "description": "Feature-rich smartwatch with health tracking"
+  },
+  {
+    "id": 5,
+    "name": "Tablet",
+    "price": 399.99,
+    "image": "https://via.placeholder.com/200?text=Tablet",
+    "description": "Portable tablet for entertainment and productivity"
+  },
+  {
+    "id": 6,
+    "name": "Portable Speaker",
+    "price": 89.99,
+    "image": "https://via.placeholder.com/200?text=Speaker",
+    "description": "Compact speaker with excellent sound quality"
+  },
+  {
+    "id": 7,
+    "name": "USB-C Cable",
+    "price": 12.99,
+    "image": "https://via.placeholder.com/200?text=Cable",
+    "description": "Durable USB-C charging and data cable"
+  },
+  {
+    "id": 8,
+    "name": "Webcam",
+    "price": 59.99,
+    "image": "https://via.placeholder.com/200?text=Webcam",
+    "description": "4K webcam for video conferencing"
+  }
+]

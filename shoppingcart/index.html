@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Shopping Cart</h1>
+        
+        <div class="products-section">
+            <h2>Products</h2>
+            <div class="products" id="products"></div>
+        </div>
+
+        <div class="cart-section">
+            <h2>Cart</h2>
+            <div class="cart" id="cart">
+                <p class="empty-message">Your cart is empty</p>
+            </div>
+            <div class="cart-summary">
+                <p>Total Items: <span id="totalItems">0</span></p>
+                <p class="total-price">Total Price: $<span id="totalPrice">0.00</span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

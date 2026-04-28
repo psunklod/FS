@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Stopwatch</h1>
+        
+        <div class="stopwatch">
+            <div class="display">
+                <span id="hours">00</span>:<span id="minutes">00</span>:<span id="seconds">00</span>:<span id="milliseconds">00</span>
+            </div>
+
+            <div class="buttons-group">
+                <div class="button-row">
+                    <button id="startBtn" type="button" class="start-btn">Start</button>
+                    <button id="stopBtn" type="button" class="stop-btn" disabled>Stop</button>
+                </div>
+                <div class="button-row">
+                    <button id="lapBtn" type="button" class="lap-btn" disabled>Lap</button>
+                    <button id="resetBtn" type="button" class="reset-btn">Reset</button>
+                </div>
+            </div>
+
+            <div class="laps">
+                <h2>Laps</h2>
+                <ul id="lapsList" class="laps-list"></ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

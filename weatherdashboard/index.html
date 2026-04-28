@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Weekly Weather Dashboard</h1>
+            <p class="subtitle">7-Day Forecast Analysis</p>
+        </div>
+
+        <div class="weather-summary">
+            <div class="summary-card temp">
+                <span class="label">Avg Temperature</span>
+                <span class="value">22.4°C</span>
+            </div>
+            <div class="summary-card humidity">
+                <span class="label">Avg Humidity</span>
+                <span class="value">68%</span>
+            </div>
+            <div class="summary-card rainfall">
+                <span class="label">Total Rainfall</span>
+                <span class="value">45mm</span>
+            </div>
+            <div class="summary-card wind">
+                <span class="label">Avg Wind Speed</span>
+                <span class="value">12 km/h</span>
+            </div>
+        </div>
+
+        <div class="charts-grid">
+            <div class="chart-section">
+                <h2>Temperature Trend (Line Chart)</h2>
+                <div class="chart-wrapper">
+                    <canvas id="temperatureChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-section">
+                <h2>Daily Rainfall (Bar Chart)</h2>
+                <div class="chart-wrapper">
+                    <canvas id="rainfallChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-section">
+                <h2>Weather Distribution (Pie Chart)</h2>
+                <div class="chart-wrapper">
+                    <canvas id="weatherChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-section">
+                <h2>Humidity Levels (Line Chart)</h2>
+                <div class="chart-wrapper">
+                    <canvas id="humidityChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <div class="data-table">
+            <h2>Daily Weather Data</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Temperature</th>
+                        <th>Humidity</th>
+                        <th>Rainfall</th>
+                        <th>Wind Speed</th>
+                        <th>Condition</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>20°C</td>
+                        <td>65%</td>
+                        <td>5mm</td>
+                        <td>10 km/h</td>
+                        <td>Cloudy</td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>22°C</td>
+                        <td>70%</td>
+                        <td>8mm</td>
+                        <td>12 km/h</td>
+                        <td>Rainy</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>24°C</td>
+                        <td>60%</td>
+                        <td>2mm</td>
+                        <td>8 km/h</td>
+                        <td>Sunny</td>
+                    </tr>
+                    <tr>
+                        <td>Thursday</td>
+                        <td>23°C</td>
+                        <td>68%</td>
+                        <td>6mm</td>
+                        <td>14 km/h</td>
+                        <td>Partly Cloudy</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>21°C</td>
+                        <td>72%</td>
+                        <td>10mm</td>
+                        <td>15 km/h</td>
+                        <td>Rainy</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td>19°C</td>
+                        <td>75%</td>
+                        <td>12mm</td>
+                        <td>18 km/h</td>
+                        <td>Rainy</td>
+                    </tr>
+                    <tr>
+                        <td>Sunday</td>
+                        <td>25°C</td>
+                        <td>55%</td>
+                        <td>2mm</td>
+                        <td>9 km/h</td>
+                        <td>Sunny</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
